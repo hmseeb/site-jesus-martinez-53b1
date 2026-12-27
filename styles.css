@@ -321,6 +321,7 @@ a{ color:inherit; }
   position:relative;
   counter-increment:step;
   padding:clamp(24px, 2.6vw, 34px);
+  padding-right:88px;
   border-radius:var(--radius-card);
   background:var(--tint-2);
   box-shadow:var(--shadow-soft);
@@ -329,12 +330,12 @@ a{ color:inherit; }
 .step::before{
   content:counter(step);
   position:absolute;
-  right:20px; bottom:14px;
+  top:20px; right:24px;
   font-family:"Oswald", sans-serif;
-  font-size:6rem;
+  font-size:clamp(56px, 6vw, 88px);
   font-weight:700;
   line-height:1;
-  color:#65776e;        /* ≥3:1 against --tint */
+  color:#5c7a68;        /* ≥3:1 against the card */
   pointer-events:none;
 }
 .step__icon{
@@ -353,14 +354,11 @@ a{ color:inherit; }
 .step p{
   position:relative; z-index:1;
   margin-top:10px;
-  padding-right:56px;
   color:var(--muted);
   font-size:.99rem;
 }
 @media (max-width:880px){
   .steps__list{ grid-template-columns:1fr; }
-  .step::before{ font-size:4.6rem; right:18px; bottom:14px; }
-  .step p{ padding-right:68px; }
 }
 
 /* ----------------------------------------------------------- service area */
