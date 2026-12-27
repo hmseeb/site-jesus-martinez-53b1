@@ -234,6 +234,11 @@ a{ color:inherit; }
   .chips--float{ top:calc(73px + 12px); }
 }
 
+@media (max-width:640px){
+  /* keep the vehicle and its amber lights in frame above the headline */
+  .hero__media img{ object-fit:cover; object-position:62% 40%; }
+}
+
 /* ----------------------------------------------------- service as index */
 .service{ padding:calc(var(--pad-section) * .5) 0; }
 .service__grid{
