@@ -321,7 +321,7 @@ a{ color:inherit; }
 .faq > .shell dt{ color:var(--cream-ink); }
 .steps > .shell p,
 .faq > .shell p,
-.faq > .shell dd{ color:var(--cream-muted); }
+.faq > .shell .faq__item dd{ color:var(--cream-muted); }
 .steps > .shell .step,
 .faq > .shell .faq__item{
   background:var(--cream-card);
