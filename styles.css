@@ -105,14 +105,14 @@ a{ color:inherit; }
   letter-spacing:.01em;
   text-decoration:none;
   cursor:pointer;
-  transition:transform .18s ease, opacity .18s ease, box-shadow .18s ease;
+  transition:transform 200ms ease, opacity 200ms ease, box-shadow 200ms ease;
 }
 .btn--accent{
   background:var(--accent);
   color:var(--accent-ink);
-  box-shadow:0 10px 26px -10px rgb(240 162 2 / .75);
+  box-shadow:0 1px 2px rgb(0 0 0 / .04), 0 12px 32px -8px rgb(0 0 0 / .35);
 }
-.btn--accent:hover{ transform:translateY(-2px); }
+.btn--accent:hover{ transform:translateY(-1px); }
 .btn--accent:active{ transform:translateY(0); }
 .btn--sm{ min-height:46px; padding:11px 20px; font-size:.95rem; }
 .btn--lg{ min-height:58px; padding:17px 34px; font-size:1.05rem; }
