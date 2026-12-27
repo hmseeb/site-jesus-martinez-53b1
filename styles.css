@@ -244,12 +244,12 @@ a{ color:inherit; }
 }
 
 /* ----------------------------------------------------- service as index */
-.service{ padding:calc(var(--pad-section) * .5) 0; }
+.service{ padding:calc(var(--pad-section) * .5) 0 clamp(64px, 6vw, 96px); }
 .service__grid{
   display:grid;
   grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);
   gap:clamp(28px, 5vw, 64px);
-  align-items:start;
+  align-items:center;
 }
 .service__figure{ margin:0; }
 .service__figure img{
@@ -430,19 +430,19 @@ a{ color:inherit; }
 
 /* ----------------------------------------------------------------- hours */
 .hours{
-  padding:clamp(56px, 6vw, 84px) 0;
+  padding:clamp(56px, 6vw, 84px) 0 clamp(64px, 6vw, 96px);
   background:var(--ink-2);
 }
 .hours__inner{
   display:grid;
-  grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);
+  grid-template-columns:minmax(0,7fr) minmax(0,5fr);
   gap:clamp(28px, 5vw, 64px);
   align-items:start;
 }
 .hours h2{
   font-size:clamp(2rem, 4.6vw, 3.5rem);
   letter-spacing:-0.025em;
-  max-width:14ch;
+  max-width:22ch;
 }
 .hours__facts{ display:grid; gap:18px; }
 .hours__fact{
